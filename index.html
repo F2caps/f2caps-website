@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>F2 Caps - Fearless Forward</title>
+    <style>
+        /* Basic CSS Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+
+        header {
+            background: url('https://source.unsplash.com/random/1920x1080/?urban,street') no-repeat center center/cover;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            position: relative;
+        }
+
+        header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+        }
+
+        header h1 {
+            font-size: 4rem;
+            z-index: 1;
+        }
+
+        header p {
+            font-size: 1.5rem;
+            z-index: 1;
+            margin: 1rem 0;
+        }
+
+        .btn {
+            z-index: 1;
+            background: #ff4500;
+            color: white;
+            padding: 1rem 2rem;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background: #e03e00;
+        }
+
+        section {
+            padding: 4rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        #about {
+            background: #fff;
+        }
+
+        #products {
+            background: #eee;
+            text-align: center;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .product {
+            background: white;
+            padding: 1rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .product img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+
+        #features {
+            background: #fff;
+            text-align: center;
+        }
+
+        .features-list {
+            list-style: none;
+            margin-top: 2rem;
+        }
+
+        .features-list li {
+            font-size: 1.2rem;
+            margin: 1rem 0;
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+        }
+
+        footer a {
+            color: #ff4500;
+            text-decoration: none;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 3rem;
+            }
+            header p {
+                font-size: 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>F2 Caps</h1>
+        <p>Redefining Headwear with Fearless Edge – Launching Today!</p>
+        <a href="#products" class="btn">Shop Now</a>
+    </header>
+
+    <section id="about">
+        <h2>The F2 Story: From Sketch to Street</h2>
+        <p>Born in the gritty heart of city streets, F2 stands for <strong>Fearless Forward</strong>—a mantra for those who charge ahead without looking back. Our creators, a collective of street artists, athletes, and fashion disruptors, spent years prototyping in hidden studios, blending heritage craftsmanship with cutting-edge innovation.</p>
+        <p>Launching today, F2 drops its inaugural collection: <strong>The Apex Line</strong>, a curated drop of 5 signature styles that fuse timeless silhouettes with modern twists.</p>
+    </section>
+
+    <section id="products">
+        <h2>Our Collection</h2>
+        <div class="product-grid">
+<div class="product">
+                <img src="https://source.unsplash.com/random/300x300/?cap,snapback" alt="Snapback Cap">
+                <h3>Adjustable Snapback</h3>
+                <p>Crafted from recycled ocean-bound plastics. $28</p>
+            </div>
+            <div class="product">
+                <img src="https://source.unsplash.com/random/300x300/?cap,dadhat" alt="Dad Hat">
+                <h3>Unstructured Dad Hat</h3>
+                <p>Buttery-soft organic cotton. $28</p>
+            </div>
+            <div class="product">
+                <img src="https://source.unsplash.com/random/300x300/?cap,trucker" alt="Trucker Cap">
+                <h3>Limited-Edition Trucker</h3>
+                <p>Embroidered with urban motifs. $28</p>
+            </div>
+            <!-- Add more products as needed -->
+        </div>
+    </section>
+
+    <section id="features">
+        <h2>What Sets F2 Apart?</h2>
+        <ul class="features-list">
+            <li><strong>Sustainability at the Core</strong>: Every cap is made with earth-friendly materials, carbon-neutral from day one.</li>
+            <li><strong>Customization Kingdom</strong>: Monogramming options for initials, codes, or jokes.</li>
+            <li><strong>Price Point That Pops</strong>: Starting at $28, no gatekeeping—just pure value.</li>
+            <li><strong>Collab Vibes Incoming</strong>: Partnerships with skate crews and musicians for Q4 drops.</li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 F2 Caps. All rights reserved.</p>
+        <p>Follow us: <a href="https://instagram.com/F2Caps">@F2Caps on Instagram</a> | <a href="https://x.com/F2Caps">@F2Caps on X</a></p>
+        <p>For press: <a href="mailto:press@f2caps.com">press@f2caps.com</a></p>
+    </footer>
+
+    <script>
+        // Simple smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
